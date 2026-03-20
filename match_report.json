@@ -1,0 +1,49 @@
+{
+  "overall_score": 63.4,
+  "tech_score": 69.2,
+  "soft_score": 50.0,
+  "recommendation": "Moderate match \ud83d\udfe1",
+  "matched_tech_skills": [
+    "AWS",
+    "Docker",
+    "NLP",
+    "Prodigy",
+    "PyTorch",
+    "Python",
+    "annotation",
+    "information extraction",
+    "spaCy"
+  ],
+  "missing_tech_skills": [
+    "GCP",
+    "Git",
+    "TensorFlow",
+    "machine learning"
+  ],
+  "matched_soft_skills": [
+    "communication"
+  ],
+  "resume_entities": {
+    "PERSON": [
+      "Docker",
+      "Jane Doe"
+    ],
+    "DATE": [
+      "5 years"
+    ],
+    "ORG": [
+      "NLP",
+      "PyTorch",
+      "Acme Corp",
+      "EU",
+      "AWS",
+      "BERT"
+    ],
+    "GPE": [
+      "Python"
+    ]
+  },
+  "jd_experience_requirements": [
+    "3+ "
+  ]
+}
